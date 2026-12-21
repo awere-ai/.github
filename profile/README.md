@@ -14,4 +14,10 @@ Go back to any saved point of a run, change one decision and see what happens ne
 - **Sandboxed.** Choose a sandbox to keep agents away from your files and the open network.
 - **Verifiable.** Share a run in one file. A separate program checks the record without running your code.
 
-The code, the specification and the documentation sources are in [awere-ai/awere](https://github.com/awere-ai/awere), under the Apache-2.0 licence.
+```bash
+python -m pip install awere awere-sdk awere-verify
+```
+
+- Documentation and tutorial: [awere.dev](https://awere.dev/)
+- Code and specification: [awere-ai/awere](https://github.com/awere-ai/awere), under the Apache-2.0 licence
+- Packages on PyPI: [awere](https://pypi.org/project/awere/), [awere-sdk](https://pypi.org/project/awere-sdk/) and the independent verifier [awere-verify](https://pypi.org/project/awere-verify/)
